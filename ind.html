@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Diwali My Love</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #1a0a2e 0%, #3d1b4d 50%, #ff6b35 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        .diya-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .diya {
+            position: absolute;
+            font-size: 30px;
+            animation: flicker 2s infinite alternate;
+        }
+
+        @keyframes flicker {
+            0%, 100% { opacity: 1; filter: brightness(1); }
+            50% { opacity: 0.8; filter: brightness(1.2); }
+        }
+
+        .sparkle {
+            position: absolute;
+            width: 3px;
+            height: 3px;
+            background: #ffd700;
+            border-radius: 50%;
+            animation: sparkleAnim 3s infinite;
+            box-shadow: 0 0 10px #ffd700;
+        }
+
+        @keyframes sparkleAnim {
+            0%, 100% { transform: scale(0) rotate(0deg); opacity: 0; }
+            50% { transform: scale(1) rotate(180deg); opacity: 1; }
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 30px;
+            padding: 60px 40px;
+            max-width: 600px;
+            width: 90%;
+            box-shadow: 0 20px 60px rgba(255, 107, 53, 0.4);
+            text-align: center;
+            position: relative;
+            z-index: 2;
+            animation: fadeInUp 1s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .header {
+            font-size: 48px;
+            color: #ff6b35;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+            animation: glow 2s infinite alternate;
+        }
+
+        @keyframes glow {
+            from { text-shadow: 2px 2px 4px rgba(255, 107, 53, 0.3); }
+            to { text-shadow: 2px 2px 20px rgba(255, 107, 53, 0.6); }
+        }
+
+        .subheader {
+            font-size: 28px;
+            color: #d35400;
+            margin-bottom: 30px;
+            font-style: italic;
+        }
+
+        .message {
+            font-size: 20px;
+            color: #333;
+            line-height: 1.8;
+            margin: 30px 0;
+            padding: 30px;
+            background: linear-gradient(135deg, #fff5e6 0%, #ffe4cc 100%);
+            border-radius: 20px;
+            border-left: 5px solid #ff6b35;
+            text-align: left;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .heart {
+            display: inline-block;
+            color: #e74c3c;
+            animation: heartbeat 1.5s infinite;
+            font-size: 24px;
+            margin: 0 5px;
+        }
+
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            25% { transform: scale(1.2); }
+            50% { transform: scale(1); }
+        }
+
+        .footer {
+            margin-top: 30px;
+            font-size: 18px;
+            color: #555;
+            font-style: italic;
+        }
+
+        .decorative-line {
+            width: 100px;
+            height: 3px;
+            background: linear-gradient(90deg, #ff6b35, #ffd700);
+            margin: 20px auto;
+            border-radius: 2px;
+        }
+
+        @media (max-width: 600px) {
+            .card {
+                padding: 40px 25px;
+            }
+            .header {
+                font-size: 36px;
+            }
+            .subheader {
+                font-size: 22px;
+            }
+            .message {
+                font-size: 18px;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="diya-container" id="diyaContainer"></div>
+
+    <div class="card">
+        <div class="header">🪔 Happy Diwali 🪔</div>
+        <div class="subheader">Meri Jaan ✨</div>
+        
+        <div class="decorative-line"></div>
+        
+        <div class="message">
+            <p>Jaanu, yeh Diwali bahut special hai kyunki tu hai mere saath <span class="heart">❤️</span></p>
+            <br>
+            <p><strong>I love you yaar!</strong> Mujhe tere saath har Diwali chahiye... aisi Diwali jo bilkul mere paas ho, jisme tu mere saath Diwali mana sake. <span class="heart">💕</span></p>
+            <br>
+            <p>Meri sohnpapdi, meri patakha... sab kuch tu hi hai re! Tu hi meri roshni hai, tu hi mera pyaar hai, tu hi meri khushi hai. <span class="heart">🎆</span></p>
+            <br>
+            <p>Tere bina yeh festival bhi adhura hai. Tere smile se zyada koi diya nahi chamak sakta! <span class="heart">✨</span></p>
+            <br>
+            <p><strong>Hamesha saath rahenge hum... har Diwali, har pal, har khushi!</strong> <span class="heart">💖</span></p>
+        </div>
+
+        <div class="decorative-line"></div>
+
+        <div class="footer">
+            Forever yours <span class="heart">❤️</span><br>
+            With all my love 🪔
+        </div>
+    </div>
+
+    <script>
+        // Create diyas
+        const container = document.getElementById('diyaContainer');
+        const diyaPositions = [
+            {top: '10%', left: '10%'},
+            {top: '15%', left: '85%'},
+            {top: '70%', left: '8%'},
+            {top: '75%', left: '90%'},
+            {top: '40%', left: '5%'},
+            {top: '45%', left: '93%'}
+        ];
+
+        diyaPositions.forEach((pos, index) => {
+            const diya = document.createElement('div');
+            diya.className = 'diya';
+            diya.textContent = '🪔';
+            diya.style.top = pos.top;
+            diya.style.left = pos.left;
+            diya.style.animationDelay = `${index * 0.3}s`;
+            container.appendChild(diya);
+        });
+
+        // Create sparkles
+        for (let i = 0; i < 30; i++) {
+            const sparkle = document.createElement('div');
+            sparkle.className = 'sparkle';
+            sparkle.style.top = Math.random() * 100 + '%';
+            sparkle.style.left = Math.random() * 100 + '%';
+            sparkle.style.animationDelay = Math.random() * 3 + 's';
+            container.appendChild(sparkle);
+        }
+    </script>
+</body>
+</html>
